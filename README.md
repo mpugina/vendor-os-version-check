@@ -51,3 +51,7 @@ python3 check_versions.py \
 - `examples/inventory.example.csv` — sample device inventory (fictional devices)
 - `examples/advisories.example.json` — sample advisory data (fictional advisories)
 - `examples/sample-report.md` — output of a run against the samples
+
+## Companion guide
+
+**[Free & Open-Source Network Monitoring Tools](free-network-monitoring-tools.md)** — a curated field guide to 14 free monitoring tools (Zabbix, LibreNMS, Nagios Core, Prometheus, Grafana, Zeek, and more), with licenses, links, and field notes.
