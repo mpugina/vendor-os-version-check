@@ -24,4 +24,30 @@ process handles well, as long as an engineer reviews the output.
 - All examples in this repo are sanitized. No employer data, no production
   device names or addresses.
 
-(Code to be added by Marcio — the README-only repo is intentional for now. Do NOT write or add any code files.)
+## Usage
+
+The checker itself is `check_versions.py` (Python 3, standard library only,
+no network calls, read-only):
+
+```bash
+python3 check_versions.py \
+    --inventory examples/inventory.example.csv \
+    --advisories examples/advisories.example.json \
+    --out report.md
+```
+
+- **Inventory** — a CSV with one row per device:
+  `device,vendor,model,os_version` (an optional `site` column is carried through).
+- **Advisories** — a JSON list of vendor-published known issues, each naming
+  the vendor and the OS versions it affects. In production this file is
+  refreshed from the vendors' published advisories for the versions in the fleet.
+- **Report** — a Markdown table of the flagged devices, sorted by severity,
+  with the advisory ID and the version that fixes it. A sample run is in
+  `examples/sample-report.md`.
+
+## Files
+
+- `check_versions.py` — the checker
+- `examples/inventory.example.csv` — sample device inventory (fictional devices)
+- `examples/advisories.example.json` — sample advisory data (fictional advisories)
+- `examples/sample-report.md` — output of a run against the samples
