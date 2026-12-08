@@ -1,0 +1,6 @@
+device,vendor,model,os_version,site
+edge-fw-01,Example Networks,EF-5000,17.3.1,Example HQ
+edge-fw-02,Example Networks,EF-5000,17.3.3,Example HQ
+core-rtr-01,Sample Systems,SR-900,9.2.0,Example DC
+core-rtr-02,Sample Systems,SR-900,9.1.4,Example DC
+branch-fw-01,Example Networks,EF-2000,16.9.8,Example Branch
