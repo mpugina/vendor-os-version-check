@@ -1,0 +1,20 @@
+{
+  "advisories": [
+    {
+      "vendor": "Example Networks",
+      "id": "EX-2026-001",
+      "severity": "high",
+      "summary": "Example advisory: management interface may stop responding under sustained logging load.",
+      "affected_versions": ["17.3.1", "17.3.2"],
+      "fixed_in": "17.3.3"
+    },
+    {
+      "vendor": "Sample Systems",
+      "id": "SS-2026-014",
+      "severity": "critical",
+      "summary": "Example advisory: crafted packet can cause the routing process to restart.",
+      "affected_versions": ["9.1.4"],
+      "fixed_in": "9.2.0"
+    }
+  ]
+}
